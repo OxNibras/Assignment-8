@@ -1,6 +1,6 @@
 const Footer = () => {
   return (
-    <div className="shadow-sm pt-11 px-4 md:px-33 text-center mt-25">
+    <footer className="shadow-sm pt-11 px-4 md:px-33 text-center mt-25">
       <div className="space-y-2.5">
         <h1 className="text-4xl font-bold">Gadget Heaven</h1>
         <p className="text-gray-500 font-medium">
@@ -57,7 +57,7 @@ const Footer = () => {
         </div>
       </div>
       <p className="mt-11 text-gray-600 text-sm font-medium pb-3">© 2026 GadgetsHeaven. All rights reserved.</p>
-    </div>
+    </footer>
   );
 };
 

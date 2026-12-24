@@ -1,4 +1,4 @@
-import { Heart, Link, Menu, ShoppingCart } from "lucide-react";
+import { Heart, Menu, ShoppingCart } from "lucide-react";
 import { useContext, useState } from "react";
 import { NavLink, useLocation } from "react-router";
 import { CartContext } from "./Root";
@@ -32,20 +32,24 @@ const Navbar = () => {
         <h1 className="md:text-2xl font-bold ">Gadget Heaven</h1>
       </div>
       <div className="flex gap-4 items-start lg:order-3 mb-5 md:mb-0">
+        <NavLink to={'dashboard/cart'}>
         <div className="border border-gray-300 rounded-full p-2.5 bg-white cursor-pointer">
-          <NavLink to={'dashboard/cart'}>
-          <ShoppingCart className="cursor-pointer" size={20} color="black" />
-          </NavLink>
          
+          <ShoppingCart className="cursor-pointer" size={20} color="black" />
+          
+  
         </div>
+        </NavLink>
         { cart.length ?
          <div className="text-xs rounded-full -ml-8 -mt-1 font-bold bg-yellow-300 text-white px-2 py-1 ">{cart.length}</div> : ''
         }
+        <NavLink to={'dashboard/wishlist'}>
         <div className="border border-gray-300 cursor-pointer rounded-full p-2.5 bg-white">
-          <NavLink to={'dashboard/wishlist'}>
+          
           <Heart className="cursor-pointer" color="black" size={20} />
-          </NavLink>
+          
         </div>
+        </NavLink>
          { wishlist.length ?
          <div className="text-xs rounded-full -ml-8 -mt-1 font-bold bg-red-400 text-white px-2 py-1 ">{wishlist.length}</div> : ''
         }

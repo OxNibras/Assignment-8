@@ -95,7 +95,7 @@ const GadgetDetail = () => {
             <span className="text-sm font-semibold">{rating}</span>
           </div>
           <div className="flex gap-4 mt-4">
-            <button onClick={()=>handleAddToCart(gadget)} className="py-0 md:py-3  flex hover:opacity-80 active:scale-95 transition-all duration-280 cursor-pointer text-xs text-white items-center font-bold gap-2 px-5  md:px-5.5 rounded-4xl bg-[#9538E2]">
+            <button onClick={()=>handleAddToCart(gadget)} className="py-0 md:py-3  flex hover:opacity-80 active:scale-95 transition-all duration-280 cursor-pointer text-xs text-white items-center font-bold gap-2 px-5 md:text-lg md:px-5.5 rounded-4xl bg-[#9538E2]">
               Add to Cart <ShoppingCart size={19}></ShoppingCart>
             </button>
             <button onClick={()=>handleAddToWishlist(gadget)} className="p-4 cursor-pointer border hover:bg-gray-100 transition-all duration-280 active:scale-95   border-gray-300 rounded-full">
