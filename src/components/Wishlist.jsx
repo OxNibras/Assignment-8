@@ -2,23 +2,33 @@ import { X } from "lucide-react";
 import { useContext } from "react";
 import { CartContext } from "./Root";
 
-
 const Wishlist = () => {
-    const {wishlist,setWishlist,setCart,cart} = useContext(CartContext)
-    const handleAddToCart = gadget => {
-        const alreadyInCart = cart.find(item => item.product_id === gadget.product_id)
-        if(alreadyInCart){
-            return
-        }
-        setCart([...cart,gadget])
+  const { wishlist, setWishlist, setCart, cart } = useContext(CartContext);
+  const handleAddToCart = (gadget) => {
+    const alreadyInCart = cart.find(
+      (item) => item.product_id === gadget.product_id,
+    );
+    if (alreadyInCart) {
+      return;
     }
+    setCart([...cart, gadget]);
+  };
   return (
     <div>
       <div className="w-10/12 mx-auto">
-      <div>
-        <h1 className="text-2xl font-bold mt-12">Wishlist</h1>
-      </div>
+        <div>
+          <h1 className="text-2xl font-bold mt-12">Wishlist</h1>
+        </div>
         <div className="space-y-6 mt-8">
+          {wishlist.length ? (
+            ""
+          ) : (
+            <div>
+              <h1 className="text-center text-4xl font-bold">
+                Your wishlist is empty
+              </h1>
+            </div>
+          )}
           {wishlist.map((item) => (
             <div
               key={item.product_id}
@@ -35,7 +45,12 @@ const Wishlist = () => {
                 <h3 className="text-2xl font-bold">{item.product_title}</h3>
                 <p className="text-gray-500 font-medium">{item.description}</p>
                 <h5 className="text-xl font-semibold">Price: ${item.price}</h5>
-                <button onClick={()=>handleAddToCart(item)} className="py-3 px-6 rounded-4xl bg-purple-600 text-white font-bold hover:opacity-80 cursor-pointer">Add to Cart</button>
+                <button
+                  onClick={() => handleAddToCart(item)}
+                  className="py-3 px-6 rounded-4xl bg-purple-600 text-white font-bold hover:opacity-80 cursor-pointer"
+                >
+                  Add to Cart
+                </button>
               </div>
               <div
                 onClick={() =>

@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "title": "AI's Biggest Breakthroughs and Challenges in 2026",
+    "badge": "TRENDING",
+    "date": "December 19, 2026",
+    "publisher": "AP News",
+    "description": "A look at the major AI developments of 2026, including powerful new models, AI agents, growing adoption and concerns about safety.",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Artificial intelligence technology",
+    "url": "https://apnews.com/article/9e7280d9b3469d7b750004b305ece7e8"
+  },
+  {
+    "id": 2,
+    "title": "Nvidia Halts Shipments of Several AI Chips to China",
+    "badge": "CHIP NEWS",
+    "date": "December 15, 2026",
+    "publisher": "Reuters",
+    "description": "Nvidia reportedly suspends shipments of several AI chips to Chinese customers amid changing export restrictions.",
+    "image": "https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Graphics processor and computer hardware",
+    "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+  },
+  {
+    "id": 3,
+    "title": "Samsung Unveils New AI Kitchen Technology",
+    "badge": "GADGETS",
+    "date": "December 23, 2026",
+    "publisher": "Samsung Newsroom",
+    "description": "Samsung introduces smart kitchen appliances with AI features designed to make everyday cooking and food management easier.",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Modern smart kitchen",
+    "url": "https://news.samsung.com/us/samsung-showcase-kitchen-lineup-aimed-easing-everyday-tasks-ces-2027/"
+  },
+  {
+    "id": 4,
+    "title": "SpaceX Starship Achieves a Major Rocket Recovery Milestone",
+    "badge": "SPACE",
+    "date": "December 22, 2026",
+    "publisher": "Reuters",
+    "description": "SpaceX reaches a significant milestone in reusable rocket technology with a Starship mission involving recovery of both rocket stages.",
+    "image": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Rocket launching into space",
+    "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+  },
+  {
+    "id": 5,
+    "title": "Nintendo Patent Explores New Game Data Compression",
+    "badge": "GAMING",
+    "date": "December 22, 2026",
+    "publisher": "Gaming Coverage",
+    "description": "A reported Nintendo patent explores lossless game data compression, potentially relevant to future game storage and distribution.",
+    "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Video game controller",
+    "url": "https://shattered.io/nintendo-lossless-compression-switch-2-physical-games-zero-specs-dec-21/"
+  },
+  {
+    "id": 6,
+    "title": "Xbox Free Play Days Features a New Selection of Games",
+    "badge": "GAMING",
+    "date": "December 17, 2026",
+    "publisher": "Windows Central",
+    "description": "Xbox's holiday Free Play Days lineup brings a selection of games for players to explore during the seasonal gaming event.",
+    "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Gaming console and controller",
+    "url": "https://www.windowscentral.com/gaming/xbox/xbox-free-play-days-has-acquired-some-major-hits-this-week-including-call-of-duty-modern-warfare-4s-free-trial-palworld-and-wwe-2k26"
+  },
+  {
+    "id": 7,
+    "title": "PC Gaming Show Reveals Upcoming Games",
+    "badge": "GAMING",
+    "date": "December 2026",
+    "publisher": "PC Gamer",
+    "description": "The PC Gaming Show highlights upcoming games, new trailers, announcements and updates from across the PC gaming industry.",
+    "image": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Gaming PC setup",
+    "url": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/"
+  },
+  {
+    "id": 8,
+    "title": "The Simpsons: Hit & Run Remaster Reportedly in Development",
+    "badge": "GAMING",
+    "date": "December 11, 2026",
+    "publisher": "Windows Central",
+    "description": "Reports about a possible remaster of the beloved open-world Simpsons game have generated excitement among longtime fans.",
+    "image": "https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Video game entertainment",
+    "url": "https://www.windowscentral.com/gaming/the-simpsons-hit-and-run-remaster-heres-everything-we-know-so-far"
+  },
+  {
+    "id": 9,
+    "title": "PlayStation Wrap-Up 2026 Is Available",
+    "badge": "PLAYSTATION",
+    "date": "December 8, 2026",
+    "publisher": "PlayStation Blog",
+    "description": "PlayStation players can explore personalized yearly gaming statistics, including gameplay activity and trophy achievements.",
+    "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "PlayStation gaming controller",
+    "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+  },
+  {
+    "id": 10,
+    "title": "Anthropic Reports Thousands of Open-Source Security Fixes",
+    "badge": "CYBERSECURITY",
+    "date": "December 23, 2026",
+    "publisher": "The Hacker News",
+    "description": "Anthropic reports that its AI-assisted security scanner has helped open-source developers identify and address thousands of software vulnerabilities.",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Cybersecurity technology",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+  },
+  {
+    "id": 11,
+    "title": "Hyundai Shows Off Atlas Humanoid Robot and Robotaxi",
+    "badge": "ROBOTICS",
+    "date": "December 23, 2026",
+    "publisher": "Hyundai Newsroom",
+    "description": "Hyundai teases a technology campaign featuring the Atlas humanoid robot and a driverless IONIQ 5 robotaxi ahead of CES 2027.",
+    "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Humanoid robot",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001327"
+  },
+  {
+    "id": 12,
+    "title": "Casio Confirms Customer Data Exposure Following Breach",
+    "badge": "SECURITY",
+    "date": "December 23, 2026",
+    "publisher": "Bleeping Computer",
+    "description": "Casio reports a customer data exposure incident involving a third-party service provider, raising concerns about data security.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Digital wristwatch",
+    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+  },
+  {
+    "id": 13,
+    "title": "W3C Resets Account Passwords After Security Incident",
+    "badge": "CYBERSECURITY",
+    "date": "December 23, 2026",
+    "publisher": "Bleeping Computer",
+    "description": "The World Wide Web Consortium responds to a security incident involving its systems by resetting account passwords and reviewing access.",
+    "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Digital security and online protection",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+  }
+]

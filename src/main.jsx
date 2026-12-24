@@ -10,12 +10,16 @@ import GadgetDetail from './components/GadgetDetail'
 import Dashboard from './components/Dashboard'
 import Cart from './components/Cart'
 import Wishlist from './components/Wishlist'
+import News from './components/News'
+import ErrorPage from './components/ErrorPage'
+// import Statistics from './components/Statistics'
 // import ProductDetail from './components/ProductDetail'
 
 const router = createBrowserRouter([
   {
     path: '/',
     element: <Root></Root>,
+    errorElement: <ErrorPage></ErrorPage>,
     children: [
       {
         path:'/',
@@ -39,7 +43,11 @@ const router = createBrowserRouter([
             element: <Wishlist></Wishlist>
           }
         ]
-      }
+      },
+      {
+        path: 'news',
+        element: <News></News>
+      },
     ]
   }
 ])

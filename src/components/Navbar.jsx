@@ -7,7 +7,7 @@ const Navbar = () => {
   const location = useLocation();
   const isHome = location.pathname === "/";
   const [open, setOpen] = useState(false);
-  const {cart,wishlist} = useContext(CartContext)
+  const { cart, wishlist } = useContext(CartContext);
   return (
     <nav
       className={`flex-wrap md:pb-8 flex justify-between w-11/12 mx-auto pt-5 md:items-center  ${
@@ -22,37 +22,58 @@ const Navbar = () => {
         <div
           className={`flex transition-all duration-300 flex-col items-c gap-1 lg:flex-row lg:gap-12 absolute ${open ? "text-black top-23" : "-top-60 "} lg:static lg:bg-transparent  bg-white rounded-2xl p-4  space-y-1 `}
         >
-          <NavLink to={'/'} className={({isActive})=> `${isActive && 'font-black'}`}>Home</NavLink>
-          <NavLink className={({isActive})=> `${isActive && 'text-purple-600 font-semibold'}`} to={'statistics'}>Statistics</NavLink>
-          <NavLink to={'dashboard/cart'} className={({isActive})=> `${isActive && 'text-purple-600 font-semibold'}`}>Dashboard</NavLink>
-          <NavLink to={''} className={({isActive})=> `${isActive && 'text-purple-600 font-semibold'}`}></NavLink>
+          <NavLink
+            to={"/"}
+            className={({ isActive }) => `${isActive && "font-black"}`}
+          >
+            Home
+          </NavLink>
+          <NavLink
+            to={"dashboard/cart"}
+            className={({ isActive }) =>
+              `${isActive && "text-purple-600 font-semibold"}`
+            }
+          >
+            Dashboard
+          </NavLink>
+          <NavLink
+            to={"news"}
+            className={({ isActive }) =>
+              `${isActive && "text-purple-600 font-semibold"}`
+            }
+          >
+            Tech News
+          </NavLink>
         </div>
       </div>
       <div className="lg:order-1">
         <h1 className="md:text-2xl font-bold ">Gadget Heaven</h1>
       </div>
       <div className="flex gap-4 items-start lg:order-3 mb-5 md:mb-0">
-        <NavLink to={'dashboard/cart'}>
-        <div className="border border-gray-300 rounded-full p-2.5 bg-white cursor-pointer">
-         
-          <ShoppingCart className="cursor-pointer" size={20} color="black" />
-          
-  
-        </div>
+        <NavLink to={"dashboard/cart"}>
+          <div className="border border-gray-300 rounded-full p-2.5 bg-white cursor-pointer">
+            <ShoppingCart className="cursor-pointer" size={20} color="black" />
+          </div>
         </NavLink>
-        { cart.length ?
-         <div className="text-xs rounded-full -ml-8 -mt-1 font-bold bg-yellow-300 text-white px-2 py-1 ">{cart.length}</div> : ''
-        }
-        <NavLink to={'dashboard/wishlist'}>
-        <div className="border border-gray-300 cursor-pointer rounded-full p-2.5 bg-white">
-          
-          <Heart className="cursor-pointer" color="black" size={20} />
-          
-        </div>
+        {cart.length ? (
+          <div className="text-xs rounded-full -ml-8 -mt-1 font-bold bg-yellow-300 text-white px-2 py-1 ">
+            {cart.length}
+          </div>
+        ) : (
+          ""
+        )}
+        <NavLink to={"dashboard/wishlist"}>
+          <div className="border border-gray-300 cursor-pointer rounded-full p-2.5 bg-white">
+            <Heart className="cursor-pointer" color="black" size={20} />
+          </div>
         </NavLink>
-         { wishlist.length ?
-         <div className="text-xs rounded-full -ml-8 -mt-1 font-bold bg-red-400 text-white px-2 py-1 ">{wishlist.length}</div> : ''
-        }
+        {wishlist.length ? (
+          <div className="text-xs rounded-full -ml-8 -mt-1 font-bold bg-red-400 text-white px-2 py-1 ">
+            {wishlist.length}
+          </div>
+        ) : (
+          ""
+        )}
       </div>
     </nav>
   );

@@ -4,34 +4,37 @@ import { SlidersVertical, X } from "lucide-react";
 
 const Cart = () => {
   const { cart, setCart } = useContext(CartContext);
-  const [paidTotal,setPaidTotal] = useState(0)
+  const [paidTotal, setPaidTotal] = useState(0);
   const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
   const handleSort = () => {
     const sortedCart = [...cart].sort((a, b) => b.price - a.price);
     setCart(sortedCart);
   };
   const handlePurchase = () => {
-    setPaidTotal(totalPrice)
+    setPaidTotal(totalPrice);
     document.getElementById("my_modal_1").showModal();
     setCart([]);
   };
   return (
     <div className="w-10/12 mx-auto items-center">
-     
       <div className="mt-12 flex justify-between">
         <div>
           <h1 className="md:text-2xl hidden md:flex  font-bold">Cart</h1>
         </div>
         <div className="flex gap-6 items-center ">
           <h4 className="md:text-2xl text-sm  font-bold">
-            Total cost: {totalPrice && "$" }
+            Total cost: {totalPrice && "$"}
             {totalPrice}
           </h4>
           <button
             onClick={handleSort}
             className="flex gap-2.5 py-1.5 px-3 md:py-3 md:px-5.5 border-2 font-semibold text-purple-700 border-purple-600 text-xs md:text-lg rounded-4xl hover:bg-purple-50 cursor-pointer"
           >
-            Sort <p className="hidden md:flex">by Price </p><SlidersVertical className="hidden md:flex" color="#9538E2"></SlidersVertical>
+            Sort <p className="hidden md:flex">by Price </p>
+            <SlidersVertical
+              className="hidden md:flex"
+              color="#9538E2"
+            ></SlidersVertical>
           </button>
           <button
             onClick={handlePurchase}
@@ -42,9 +45,15 @@ const Cart = () => {
         </div>
       </div>
       <div className="space-y-6 mt-8">
-         {
-        cart.length? '' : <div><h1 className="text-center text-4xl font-bold">Your cart is empty</h1></div>
-      }
+        {cart.length ? (
+          ""
+        ) : (
+          <div>
+            <h1 className="text-center text-4xl font-bold">
+              Your cart is empty
+            </h1>
+          </div>
+        )}
         {cart.map((item) => (
           <div
             key={item.product_id}
