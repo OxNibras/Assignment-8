@@ -2,6 +2,8 @@ import { Outlet } from "react-router";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import { createContext, useState } from "react";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 export const CartContext = createContext()
 const Root = () => {
     const [cart,setCart] = useState([])
@@ -13,6 +15,7 @@ const Root = () => {
                 <Outlet></Outlet>
             </div>
             <Footer></Footer>
+            <ToastContainer></ToastContainer>
         </CartContext.Provider>
     );
 };

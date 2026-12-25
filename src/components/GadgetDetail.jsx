@@ -2,6 +2,7 @@ import { Heart, ShoppingCart } from "lucide-react";
 import { useContext } from "react";
 import { useLoaderData, useParams } from "react-router";
 import { CartContext } from "./Root";
+import { toast } from "react-toastify";
 
 const GadgetDetail = () => {
   const { cart, setCart, wishlist, setWishlist } = useContext(CartContext);
@@ -11,16 +12,18 @@ const GadgetDetail = () => {
   const handleAddToCart = (gadget) => {
     const alreadyInCart = cart.find(item => item.product_id === gadget.product_id)
     if(alreadyInCart){
-      return 
+      return toast.warning('This item is already in Cart!')
     }
     setCart([...cart, gadget]);
+    toast.success('Item added to cart')
   };
   const handleAddToWishlist = (gadget) => {
     const alreadyInList = wishlist.find(item => item.product_id === gadget.product_id)
     if(alreadyInList){
-      return
+      return toast.warning('Item is already in wishlist!')
     }
     setWishlist([...wishlist, gadget]);
+    toast.success('Item added to Wishlist')
   };
   if (!Array.isArray(data)) {
     return;

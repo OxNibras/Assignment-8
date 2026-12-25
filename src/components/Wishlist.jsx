@@ -1,6 +1,7 @@
 import { X } from "lucide-react";
 import { useContext } from "react";
 import { CartContext } from "./Root";
+import { toast } from "react-toastify";
 
 const Wishlist = () => {
   const { wishlist, setWishlist, setCart, cart } = useContext(CartContext);
@@ -46,17 +47,22 @@ const Wishlist = () => {
                 <p className="text-gray-500 font-medium">{item.description}</p>
                 <h5 className="text-xl font-semibold">Price: ${item.price}</h5>
                 <button
-                  onClick={() => handleAddToCart(item)}
+                  onClick={() => {
+                    handleAddToCart(item)
+                    toast.success('Item added to cart')
+                  }}
                   className="py-3 px-6 rounded-4xl bg-purple-600 text-white font-bold hover:opacity-80 cursor-pointer"
                 >
                   Add to Cart
                 </button>
               </div>
               <div
-                onClick={() =>
+                onClick={() =>{
                   setWishlist(
                     wishlist.filter((c) => c.product_id !== item.product_id),
                   )
+                  toast.error('Item removed from Wishlist')
+                }
                 }
                 className="absolute top-5 right-5 border-2 p-1.5 sm:p-2 rounded-full border-red-600 text-red-600 cursor-pointer"
               >

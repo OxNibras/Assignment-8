@@ -1,6 +1,7 @@
 import { useContext, useState } from "react";
 import { CartContext } from "./Root";
 import { SlidersVertical, X } from "lucide-react";
+import { toast } from "react-toastify";
 
 const Cart = () => {
   const { cart, setCart } = useContext(CartContext);
@@ -28,7 +29,7 @@ const Cart = () => {
           </h4>
           <button
             onClick={handleSort}
-            className="flex gap-2.5 py-1.5 px-3 md:py-3 md:px-5.5 border-2 font-semibold text-purple-700 border-purple-600 text-xs md:text-lg rounded-4xl hover:bg-purple-50 cursor-pointer"
+            className="flex gap-2 py-1.5 px-3 md:py-3 md:px-5.5 border-2 font-semibold text-purple-700 border-purple-600 text-xs md:text-lg rounded-4xl hover:bg-purple-50 cursor-pointer"
           >
             Sort <p className="hidden md:flex">by Price </p>
             <SlidersVertical
@@ -72,8 +73,10 @@ const Cart = () => {
               <h5 className="text-xl font-semibold">Price: ${item.price}</h5>
             </div>
             <div
-              onClick={() =>
+              onClick={() => {
                 setCart(cart.filter((c) => c.product_id !== item.product_id))
+                toast.error('Item removed from Cart')
+              }
               }
               className="absolute top-5 right-5 border-2 p-1.5 sm:p-2 rounded-full border-red-600 text-red-600 cursor-pointer"
             >
